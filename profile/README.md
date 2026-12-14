@@ -8,6 +8,12 @@ Vancouver and London · [barglabs.ai](https://barglabs.ai) · [cejel.dev](https:
 
 A fixed-scope review of one repository that answers one named question, with evidence your customer, buyer or acquirer can rerun and get the same result. Two parts, kept separate: an evidence review with Cejel, and a senior engineer's adversarial reading of the code against your own written claims, including whether a pass rests only on tests the author chose and whether new code is actually called. Two to three weeks. Details at [barglabs.ai](https://barglabs.ai).
 
+## Darz
+
+[Darz](https://github.com/BargLabs/darz) checks whether changes to CI workflows and test settings require a code owner’s approval and whether a coding agent can approve its own pull request. Each check reports `pass`, `fail` or `unverifiable` and identifies the evidence behind the result.
+
+We ran Darz on [482 public GitHub repositories](https://www.barglabs.ai/writing/darz-gate-scan). [Explore the results in the Hugging Face Space](https://huggingface.co/spaces/BargLabs/darz) or [download the anonymised dataset](https://huggingface.co/datasets/BargLabs/darz-gate-scan).
+
 ## Cejel: released
 
 A deterministic, offline trust certificate for source code. Point it at a repository and it scores eleven criteria against a published rubric, binds every criterion to a specific file, line and content hash, and issues a certificate. No network call, no model call, no telemetry, and it never uploads source. When the recognised source is too thin to support a verdict it returns `insufficient_source` and declines to score rather than guessing.
