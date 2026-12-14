@@ -1,6 +1,6 @@
 # Barg Labs
 
-Vancouver and London · [barglabs.ai](https://barglabs.ai) · [cejel.dev](https://cejel.dev)
+Vancouver and London · [barglabs.ai](https://barglabs.ai) · [cejel.dev](https://cejel.dev) · [Hugging Face](https://huggingface.co/BargLabs)
 
 **Proof for code you didn't write.** AI agents now write code and report on their own work. The people who must accept that work get the report, not evidence they can check. We build the evidence.
 
