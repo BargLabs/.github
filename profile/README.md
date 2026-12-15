@@ -24,9 +24,13 @@ There is no AI in Cejel. Same repository, same revision, same release, same rubr
 
 Also available as signed binaries, a container image, a [GitHub Action](https://github.com/marketplace/actions/cejel), a Homebrew tap, and on the MCP Registry. AGPL-3.0.
 
+[Explore a sample certificate in the Cejel Space](https://huggingface.co/spaces/BargLabs/cejel).
+
 ## Dunstan: released
 
 Checks the claims in a coding agent's report of its work (files changed, tests run, issues closed) against the pull request's own record, and reports the verdict as a check run. No model decides the verdict, and anyone can rerun it from the record it writes. On npm as `dunstan`, as a [GitHub Action](https://github.com/marketplace/actions/dunstan-handback-check) and as a Claude Code plugin. AGPL-3.0.
+
+[Explore example claims in the Dunstan Space](https://huggingface.co/spaces/BargLabs/dunstan).
 
 ## Instrument Review: available now
 
